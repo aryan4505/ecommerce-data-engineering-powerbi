@@ -166,6 +166,10 @@ python src/spark_transform.py
 
 The project includes an interactive Power BI dashboard for exploring e-commerce performance.
 
+### Dashboard Preview
+
+![E-Commerce Sales Analytics Dashboard](screenshots/ecommerce_dashboard.png)
+
 ### Dashboard Features
 
 - Total Revenue
